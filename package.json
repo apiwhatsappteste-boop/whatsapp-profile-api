@@ -1,0 +1,28 @@
+{
+  "name": "whatsapp-profile-api",
+  "version": "1.0.0",
+  "description": "API para extrair imagem de perfil do WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "keywords": [
+    "whatsapp",
+    "profile",
+    "api",
+    "vercel"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT"
+}
+
