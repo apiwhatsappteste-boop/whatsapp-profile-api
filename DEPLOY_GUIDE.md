@@ -36,7 +36,7 @@ git branch -M main
 # Adicionar origem remota (substitua SEU_USUARIO pelo seu username do GitHub)
 git remote add origin https://github.com/SEU_USUARIO/whatsapp-profile-api.git
 
-# Fazer push do código
+# Faze
 git push -u origin main
 ```
 
